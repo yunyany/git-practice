@@ -1,0 +1,2 @@
+# Notes 
+- learned git basices
